@@ -14,7 +14,7 @@ const Navbar = () => {
       <img
         src={assets.logo}
         alt="logo"
-        className="w-32 sm:w-44 cursor-pointer"
+        className="w-22 h-22 sm:h-25 sm:w-25 cursor-pointer rounded-full"
         onClick={() => navigate("/")}
       />
       {user ? (
